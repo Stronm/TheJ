@@ -20,7 +20,7 @@ code{font-size:.92em}
 </head>
 <body>
 <h1>TheJ Privacy Policy</h1>
-<p class="meta">Version 0.5.8 &middot; Effective 1 November 2026 &middot; Applies to TheJ 0.5.8 for Windows (Microsoft Store and standalone installer)</p>
+<p class="meta">Version 0.6.5 &middot; Effective 25 November 2026 &middot; Applies to TheJ 0.6.5 for Windows (Microsoft Store and standalone installer)</p>
 <p>TheJ is made by Saanu John, an individual developer in India ("we", "us"). Contact: <a href="mailto:connetthej@gmail.com">connetthej@gmail.com</a>.</p>
 
 <div class="summary">
@@ -29,7 +29,8 @@ code{font-size:.92em}
 <li>TheJ is local-first. Your boards and files stay on your computer. TheJ works fully offline unless you choose an online feature.</li>
 <li>When you share or join a board online (beta), board content is end-to-end encrypted. Our relay server passes it along but cannot read it.</li>
 <li>The relay does see some technical information, such as your IP address, a device ID and who is in a session. It keeps a small record of each shared board's members and, for up to 7 days, encrypted copies of recent changes so people who were away can catch up. It cannot read those copies.</li>
-<li>No ads, no analytics or usage tracking, no selling of data, and no AI features. Crash reports stay on your computer.</li>
+<li>No ads, no analytics or usage tracking, and no selling of data. Crash reports stay on your computer.</li>
+<li>TheJ can tag your pictures with a small AI model that runs only on your computer. Your pictures are never uploaded for this (section 1).</li>
 </ul>
 </div>
 
@@ -41,6 +42,8 @@ code{font-size:.92em}
 <li>For online collaboration: a device signing key, kept in your operating system's credential store (Windows Credential Manager on Windows; the system keyring on Linux). The matching public key acts as your device ID.</li>
 <li>Boards you have shared online also contain a secret <strong>board key</strong> inside the <code>.thej</code> file. Anyone who has a copy of that file can decrypt that board's online session and ask to join it. Share the file only with people you trust.</li>
 <li>Diagnostic logs and, after a crash, a crash report and memory dump (see section 4).</li>
+<li><strong>Picture tags (Auto-tag pictures).</strong> TheJ looks at still pictures on your boards with a small model built into the app (Mirage, by Cactus Compute) and records what it sees: tags (such as &ldquo;taxi&rdquo; or &ldquo;night&rdquo;), a one-line description and any text it can read in the picture. <em>Read Text (OCR)</em> in a picture&rsquo;s right-click menu does the same for one picture when you ask, and puts the text into a note and on your clipboard. This runs entirely on your computer; pictures and results are never sent to us or to Cactus Compute, and are not used to train any AI. If you share a board online, its results travel with it like the rest of the board (section 2). The results are saved inside your board file, and a copy is kept in a cache in your Windows AppData folder (<code>TheJ\vision-cache</code>) so the same picture is not read twice. Text read from a picture can include personal details shown in it, such as names on a document. You can turn this off in Settings &gt; Appearance &gt; Auto-tag pictures, and delete the cache folder at any time.</li>
+<li><strong>Discord status.</strong> If the Discord app is running on your computer, TheJ tells it that you are using TheJ (&ldquo;Playing TheJ&rdquo; and for how long), and the board&rsquo;s name only if you allow it. This goes only to the Discord app on your computer; Discord then shows it to others according to your Discord settings and Discord&rsquo;s own privacy policy. TheJ sends nothing to us for this. You can turn it off in Settings &gt; Appearance &gt; Discord status, or hide all activity in Discord&rsquo;s own settings.</li>
 </ul>
 <p>TheJ does not encrypt your board files on disk. Anyone or any software with access to your files may be able to read them. Backup and cloud-sync tools you use follow their own settings.</p>
 
@@ -48,7 +51,7 @@ code{font-size:.92em}
 <p>Nothing is sent unless you choose <strong>Share</strong>, join with a code, or agree to join the live session of a shared board you open. When you do:</p>
 
 <h3>What is sent</h3>
-<p>Board changes, notes and comments, images and other files on the board (up to 200&nbsp;MB each), image previews, your cursor position, selection and view area, item locks, your display name and colour, and your role (host, editor or viewer). This goes to the other people in the session, through our relay and, where possible, directly between computers.</p>
+<p>Board changes, notes and comments, images and other files on the board (up to 200&nbsp;MB each), image previews, your cursor position, selection and view area, item locks, your display name and colour, and your role (host, editor or viewer). This goes to the other people in the session, through our relay and, where possible, directly between computers. This includes any picture tags, descriptions and text that TheJ has read from pictures on the board.</p>
 <p>Your display name is the name you set in TheJ. If you have not set one, TheJ uses your Windows account user name. Change it before sharing if you do not want others to see it.</p>
 
 <h3>End-to-end encryption</h3>
@@ -103,7 +106,7 @@ code{font-size:.92em}
 <li>No advertising and no advertising IDs.</li>
 <li>No analytics, telemetry or usage tracking in the app.</li>
 <li>We do not sell or rent personal information.</li>
-<li>No AI features, and your boards are not used to train AI.</li>
+<li>No AI that sends your content anywhere: picture tagging runs only on your computer, and your boards are not used to train AI.</li>
 <li>No user accounts or sign-in.</li>
 </ul>
 
@@ -136,7 +139,7 @@ code{font-size:.92em}
 <p>TheJ is not directed at children under 13, and we do not knowingly collect personal information from them. If you believe a child has sent us personal information, contact us and we will delete it.</p>
 
 <h2>11. Changes to this policy</h2>
-<p>This policy describes TheJ 0.5.8. We will update it when features change, for example before adding accounts, paid features or new online services, and change the date above.</p>
+<p>This policy describes TheJ 0.6.5. We will update it when features change, for example before adding accounts, paid features or new online services, and change the date above.</p>
 
 <h2>12. Contact</h2>
 <p>Saanu John, India &middot; <a href="mailto:connetthej@gmail.com">connetthej@gmail.com</a></p>

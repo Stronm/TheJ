@@ -1,15 +1,26 @@
 TheJ Privacy Policy
-Version 0.5.8 - Effective 1 November 2026
+Version 0.6.5 - Effective 25 November 2026
 Publisher: Saanu John, India - connetthej@gmail.com
 
 SUMMARY
-TheJ is local-first. Your boards and files stay on your computer, and TheJ works fully offline unless you choose an online feature. There are no ads, no analytics or usage tracking, no user accounts, no AI features, and we do not sell personal information.
+TheJ is local-first. Your boards and files stay on your computer, and TheJ works fully offline unless you choose an online feature. There are no ads, no analytics or usage tracking and no user accounts, and we do not sell personal information. TheJ can tag your pictures and read text in them with a small AI model that runs only on your computer; your pictures are never uploaded for this.
 
 ON YOUR COMPUTER
 Boards (.thej files), imported files, recovery files, settings, your display name and diagnostic logs are stored locally. A device signing key for online collaboration is kept in Windows Credential Manager. Boards you share online contain a secret board key; anyone with a copy of the file can decrypt that board's session and ask to join. Board files are not encrypted on disk.
 
+PICTURE TAGS AND TEXT RECOGNITION (OCR)
+- When Auto-tag pictures is on (the default), TheJ looks at the still pictures on your boards with a small model built into the app (Mirage, by Cactus Compute) and records what it sees: tags (such as "taxi" or "night"), a short description and any text it can read in the picture.
+- Read Text (OCR) in a picture's right-click menu does the same for one picture on request and puts the text into a note and on your clipboard.
+- This runs entirely on your computer. Pictures and results are never sent to us or to Cactus Compute, and are not used to train any AI.
+- Results are saved inside your board file. A copy is kept in a cache in your Windows AppData folder (TheJ\vision-cache) so the same picture is not read twice.
+- Text read from a picture can include personal details shown in it, such as names on a document.
+- Turn this off in Settings > Appearance > Auto-tag pictures, and delete the cache folder at any time.
+
+DISCORD STATUS
+If the Discord app is running on your computer, TheJ tells it that you are using TheJ ("Playing TheJ" and for how long), and the board's name only if you allow it. This goes only to the Discord app on your computer; Discord then shows it to others according to your Discord settings and Discord's own privacy policy. TheJ sends nothing to us for this. Turn it off in Settings > Appearance > Discord status, or hide your activity in Discord's own settings.
+
 ONLINE COLLABORATION (BETA)
-Only when you share a board, join with a code, or agree to join a shared board's live session, TheJ sends board changes, notes, comments, images and files (up to 200 MB each), previews, cursor, selection and view position, locks, your display name and colour, and your role to other session members.
+Only when you share a board, join with a code, or agree to join a shared board's live session, TheJ sends board changes, notes, comments, images and files (up to 200 MB each), previews, cursor, selection and view position, locks, your display name and colour, and your role to other session members. This includes any picture tags, descriptions and text that TheJ has read from pictures on the board.
 - Display name: the name you set in TheJ, or your Windows user name if you have not set one.
 - Encryption: this content is end-to-end encrypted with the board key. Our relay cannot read it, including the encrypted changes it keeps for catch-up. Exception: a person joining with a join code sends their display name to the relay in plain text until the host approves them.
 - Relay: our relay runs on Cloudflare Workers/Durable Objects (thej-relay.connetthej.workers.dev). It sees your IP address and connection data, your device ID (public key), the board ID, join codes, members, roles, removed devices, the board's owner-signed hosting rules, and message sizes and timing.
@@ -24,15 +35,16 @@ OTHER NETWORK USE
 - Updates: Microsoft Store copies are updated by the Store. The standalone installer build checks GitHub (api.github.com) at start-up and downloads updates from GitHub if you choose.
 - Web links and images you drop or paste are downloaded from their websites; YouTube, Vimeo and Sketchfab are asked for titles and thumbnails. Those sites see your IP address.
 - Links you open (GitHub, Microsoft Store, PayPal) open in your browser under those sites' policies.
+- Picture tagging, text recognition and Discord status do not use the internet.
 
 DIAGNOSTICS
 Logs, crash reports and memory dumps are saved on your computer (crash files on your Desktop) and are never uploaded by TheJ. Review them before sending them to us. Windows and the Microsoft Store may collect their own diagnostics.
 
 HOW WE USE INFORMATION
-Only to run online sessions (deliver messages, check membership and roles, prevent abuse) and to answer support requests. We may disclose information if required by law. Service providers: Cloudflare, Google (STUN), GitHub, Microsoft Store; they may process data in other countries.
+Only to run online sessions (deliver messages, check membership and roles, prevent abuse) and to answer support requests. We may disclose information if required by law. Service providers: Cloudflare, Google (STUN), GitHub, Microsoft Store; they may process data in other countries. Discord receives your TheJ activity only from the Discord app on your computer, if you use Discord and keep Discord status on.
 
 YOUR CHOICES AND RIGHTS
-Stay offline by not sharing or joining. Leave a session or exit TheJ at any time. Delete your local files to remove local data (copies held by other members are not affected). Email us to access or delete relay records (and anything kept with them) about your device or board; we may ask for the board ID or device ID. Depending on where you live, you may have rights to access, correct, delete or object, and to complain to a data-protection authority.
+Stay offline by not sharing or joining. Turn off Auto-tag pictures or Discord status in Settings > Appearance. Leave a session or exit TheJ at any time. Delete your local files (including the TheJ\vision-cache folder) to remove local data (copies held by other members are not affected). Email us to access or delete relay records (and anything kept with them) about your device or board; we may ask for the board ID or device ID. Depending on where you live, you may have rights to access, correct, delete or object, and to complain to a data-protection authority.
 
 SECURITY
 End-to-end encryption, signed device keys and rate limiting are used, but no system is perfectly secure. Collaboration is in beta; avoid sharing highly sensitive material.
@@ -41,7 +53,7 @@ CHILDREN
 TheJ is not directed at children under 13, and we do not knowingly collect their personal information.
 
 CHANGES
-This policy describes TheJ 0.5.8 and will be updated when features change.
+This policy describes TheJ 0.6.5. Changes since 0.5.8: picture tags and text recognition (on your computer), Discord status, and the related choices above. We will update it when features change.
 
 CONTACT
 Saanu John, India - connetthej@gmail.com
